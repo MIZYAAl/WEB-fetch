@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="WEB fetch is focused on engineering, systems thinking, and product development. Building software, systems, and beyond."/>
+<meta property="og:title" content="WEB fetch — Engineering & Product Development"/>
+<meta property="og:description" content="Building software, systems, and beyond."/>
+<meta property="og:type" content="website"/>
+<title>WEB fetch — Engineering & Product Development</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="nest-technologies.css"/>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#" class="nav-logo" onclick="showHome()">WEB fetch</a>
+  <ul class="nav-links">
+    <li><a href="#philosophy" onclick="showHome()">Philosophy</a></li>
+    <li><a href="#work" onclick="showHome()">Work</a></li>
+    <li><a href="#research" onclick="showHome()">Research</a></li>
+    <li><a href="#contact" onclick="showHome()">Contact</a></li>
+  </ul>
+  <button class="nav-mobile-toggle" onclick="toggleMobileNav()" aria-label="Open menu">
+    <svg width="22" height="16" viewBox="0 0 22 16" fill="none"><line x1="0" y1="1" x2="22" y2="1" stroke="currentColor" stroke-width="1.5"/><line x1="0" y1="8" x2="22" y2="8" stroke="currentColor" stroke-width="1.5"/><line x1="0" y1="15" x2="22" y2="15" stroke="currentColor" stroke-width="1.5"/></svg>
+  </button>
+</nav>
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav" id="mobileNav">
+  <button class="mobile-close" onclick="toggleMobileNav()">✕</button>
+  <a href="#philosophy" onclick="showHome();toggleMobileNav()">Philosophy</a>
+  <a href="#work" onclick="showHome();toggleMobileNav()">Work</a>
+  <a href="#research" onclick="showHome();toggleMobileNav()">Research</a>
+  <a href="#contact" onclick="showHome();toggleMobileNav()">Contact</a>
+</div>
+
+<!-- ═══════════════ MAIN SITE ═══════════════ -->
+<div id="mainSite">
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="grid-bg"></div>
+  <p class="hero-eyebrow">Software, Systems, and beyond</p>
+  <h1 class="hero-title">Building systems<br/>that <em>matter.</em></h1>
+  <p class="hero-sub">A technology company focused on engineering, systems thinking, and product development. We work at the intersection of software, hardware, and human-centered design.</p>
+  <div class="hero-actions">
+    <a href="#work" class="btn btn-primary">View Our Work</a>
+    <a href="#approach" class="btn btn-ghost">Our Approach</a>
+  </div>
+  <div class="hero-scroll">
+    <div class="hero-scroll-line"></div>
+    <span class="scroll-dot"></span>
+    <span>Scroll to explore</span>
+  </div>
+</section>
+
+<!-- PHILOSOPHY / FOCUS -->
+<section id="philosophy">
+  <p class="section-tag reveal">Areas of Focus</p>
+  <h2 class="section-title reveal reveal-delay-1">What we <span>build.</span></h2>
+  <div class="focus-grid">
+    <div class="focus-card reveal reveal-delay-1">
+      <div class="focus-number">01</div>
+      <h3>Product Systems</h3>
+      <p>Products built as systems — not isolated features. We design for cohesion from day one.</p>
+    </div>
+    <div class="focus-card reveal reveal-delay-2">
+      <div class="focus-number">02</div>
+      <h3>Interface Design</h3>
+      <p>Clear, intuitive interfaces with strong hierarchy. Form follows function, always.</p>
+    </div>
+    <div class="focus-card reveal reveal-delay-3">
+      <div class="focus-number">03</div>
+      <h3>Application Architecture</h3>
+      <p>Scalable structures built for performance. Code that works today and grows tomorrow.</p>
+    </div>
+    <div class="focus-card reveal reveal-delay-1">
+      <div class="focus-number">04</div>
+      <h3>Marketplace Design</h3>
+      <p>Systems that connect users through efficient, well-considered flows and interactions.</p>
+    </div>
+    <div class="focus-card reveal reveal-delay-2">
+      <div class="focus-number">05</div>
+      <h3>Mobile Platforms</h3>
+      <p>Native experiences optimized for mobile contexts. Designed for how people actually use their devices.</p>
+    </div>
+    <div class="focus-card reveal reveal-delay-3">
+      <div class="focus-number">06</div>
+      <h3>Rapid Prototyping</h3>
+      <p>From idea to working product in minimal time. We move fast without cutting corners.</p>
+    </div>
+  </div>
+</section>
+
+<!-- APPROACH -->
+<section id="approach">
+  <div class="approach-header">
+    <div>
+      <p class="section-tag reveal">Approach</p>
+      <h2 class="section-title reveal reveal-delay-1">Products are built as systems —<br/><span>not screens.</span></h2>
+    </div>
+    <p class="approach-desc reveal reveal-delay-2">Designed for clarity. Built for growth. Every decision we make is in service of the whole.</p>
+  </div>
+  <div class="approach-list">
+    <div class="approach-item reveal">
+      <span class="approach-num">01</span>
+      <div>
+        <h3>Clear User Flows</h3>
+        <p>Intuitive journeys that guide users naturally through every interaction and decision.</p>
+      </div>
+    </div>
+    <div class="approach-item reveal reveal-delay-1">
+      <span class="approach-num">02</span>
+      <div>
+        <h3>Clean Architecture</h3>
+        <p>Code that's readable, testable, and maintainable by every engineer on the team.</p>
+      </div>
+    </div>
+    <div class="approach-item reveal reveal-delay-2">
+      <span class="approach-num">03</span>
+      <div>
+        <h3>Scalable Foundations</h3>
+        <p>Infrastructure designed to grow with your needs — never a bottleneck, always a platform.</p>
+      </div>
+    </div>
+    <div class="approach-item reveal reveal-delay-3">
+      <span class="approach-num">04</span>
+      <div>
+        <h3>Consistent Design Systems</h3>
+        <p>Unified visual language across all touchpoints, devices, and product surfaces.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section id="work">
+  <p class="section-tag reveal">Work</p>
+  <h2 class="section-title reveal reveal-delay-1">Products & systems<br/><span>we've built.</span></h2>
+  <div class="work-list reveal reveal-delay-2">
+    <a class="work-item" onclick="showPage('meridian')">
+      <span class="work-item-num">01</span>
+      <div class="work-item-info">
+        <h3>Meridian</h3>
+        <p>A distributed systems platform for real-time data processing at scale. Built to handle millions of events per second with sub-millisecond latency.</p>
+        <div class="work-tags">
+          <span class="tag">Infrastructure</span>
+          <span class="tag">Rust</span>
+          <span class="tag">Go</span>
+          <span class="tag">Kubernetes</span>
+        </div>
+      </div>
+      <div class="work-item-right">
+        <span class="status-badge status-production">Production</span>
+        <span class="work-arrow">↗</span>
+      </div>
+    </a>
+    <a class="work-item" onclick="showPage('canvas')">
+      <span class="work-item-num">02</span>
+      <div class="work-item-info">
+        <h3>Canvas</h3>
+        <p>Visual programming environment for complex system design. Enables teams to model, simulate, and deploy distributed architectures.</p>
+        <div class="work-tags">
+          <span class="tag">Developer Tools</span>
+          <span class="tag">TypeScript</span>
+          <span class="tag">WebGL</span>
+          <span class="tag">WASM</span>
+        </div>
+      </div>
+      <div class="work-item-right">
+        <span class="status-badge status-beta">Beta</span>
+        <span class="work-arrow">↗</span>
+      </div>
+    </a>
+    <a class="work-item" onclick="showPage('forge')">
+      <span class="work-item-num">03</span>
+      <div class="work-item-info">
+        <h3>Forge</h3>
+        <p>Unified firmware development kit bridging embedded systems and cloud infrastructure. From microcontrollers to edge computing.</p>
+        <div class="work-tags">
+          <span class="tag">Hardware Interface</span>
+          <span class="tag">C++</span>
+          <span class="tag">Embedded</span>
+          <span class="tag">IoT</span>
+        </div>
+      </div>
+      <div class="work-item-right">
+        <span class="status-badge status-development">Development</span>
+        <span class="work-arrow">↗</span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- RESEARCH -->
+<section id="research">
+  <p class="section-tag reveal">Research & Learning</p>
+  <h2 class="section-title reveal reveal-delay-1">Thinking in <span>public.</span></h2>
+  <p class="reveal reveal-delay-2" style="margin-top:20px;font-size:16px;color:var(--text2);font-weight:300">We share our learnings, research, and perspectives on building technology.</p>
+  <div class="research-tags-row reveal reveal-delay-3">
+    <span class="rtag active">All</span>
+    <span class="rtag">Distributed Systems</span>
+    <span class="rtag">Embedded Computing</span>
+    <span class="rtag">Human-Computer Interaction</span>
+    <span class="rtag">Systems Architecture</span>
+    <span class="rtag">Developer Tools</span>
+    <span class="rtag">Edge Computing</span>
+  </div>
+  <div class="research-list reveal reveal-delay-2">
+    <a class="research-item" onclick="showPage('article1')">
+      <div>
+        <div class="research-meta">
+          <span>March 2026</span>
+          <span>·</span>
+          <span>12 min read</span>
+          <span>·</span>
+          <span>Distributed Systems</span>
+        </div>
+        <h3>On Building Resilient Distributed Systems</h3>
+        <p>Exploring patterns for fault tolerance and graceful degradation in modern distributed architectures.</p>
+      </div>
+      <span class="research-arrow">↗</span>
+    </a>
+    <a class="research-item" onclick="showPage('article2')">
+      <div>
+        <div class="research-meta">
+          <span>February 2026</span>
+          <span>·</span>
+          <span>8 min read</span>
+          <span>·</span>
+          <span>Systems Architecture</span>
+        </div>
+        <h3>The Case for Vertical Integration</h3>
+        <p>Why controlling the full stack — from hardware to user interface — creates better products.</p>
+      </div>
+      <span class="research-arrow">↗</span>
+    </a>
+    <a class="research-item" onclick="showPage('article3')">
+      <div>
+        <div class="research-meta">
+          <span>January 2026</span>
+          <span>·</span>
+          <span>10 min read</span>
+          <span>·</span>
+          <span>Developer Tools</span>
+        </div>
+        <h3>Rethinking Developer Experience</h3>
+        <p>How we approach tooling design to reduce cognitive load and increase engineering velocity.</p>
+      </div>
+      <span class="research-arrow">↗</span>
+    </a>
+  </div>
+  <a class="research-view-all reveal" onclick="showPage('allArticles')">View all articles →</a>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <p class="section-tag reveal">Let's Work Together</p>
+  <h2 class="section-title reveal reveal-delay-1">Building something<br/><span>ambitious? We should talk.</span></h2>
+  <div class="contact-grid">
+    <div class="contact-left reveal reveal-delay-2">
+      <p>We partner with teams who are solving hard problems. Whether you're rethinking infrastructure, building developer tools, or bridging software and hardware — we're interested.</p>
+      <div class="contact-actions">
+        <a href="mailto:info@webfetch.io" class="btn btn-primary">Start a Conversation</a>
+        <a href="#work" class="btn btn-ghost">View Case Studies</a>
+      </div>
+      <div style="margin-top:56px;display:flex;flex-direction:column;gap:28px">
+        <div class="contact-detail">
+          <label>Email</label>
+          <a href="mailto:info@webfetch.io">info@webfetch.io</a>
+        </div>
+        <div class="contact-detail">
+          <label>Location</label>
+          <span>Karachi, PK</span>
+        </div>
+      </div>
+    </div>
+    <div class="contact-right reveal reveal-delay-3">
+      <div class="contact-form">
+        <div class="form-group">
+          <label>Name</label>
+          <input type="text" placeholder="Your name" id="fname"/>
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" placeholder="your@email.com" id="femail"/>
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea placeholder="Tell us about your project..." id="fmsg"></textarea>
+        </div>
+        <button class="form-submit" onclick="handleFormSubmit()">Send Message</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <p class="nav-logo" style="font-size:15px;font-weight:600">WEB fetch</p>
+      <p>Engineering and product development. Building software, systems, and beyond.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="#philosophy" onclick="showHome()">Philosophy</a></li>
+        <li><a href="#work" onclick="showHome()">Work</a></li>
+        <li><a href="#research" onclick="showHome()">Research</a></li>
+        <li><a href="#contact" onclick="showHome()">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Connect</h4>
+      <ul>
+        <li><a href="https://github.com" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://twitter.com" target="_blank" rel="noopener">Twitter</a></li>
+        <li><a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 WEB fetch. All rights reserved.</p>
+    <div class="footer-bottom-links">
+      <a href="#" onclick="showPage('privacy')">Privacy</a>
+      <a href="#" onclick="showPage('terms')">Terms</a>
+    </div>
+  </div>
+</footer>
+
+</div><!-- end mainSite -->
+
+<!-- ═══════════════ SUBPAGES ═══════════════ -->
+
+<!-- MERIDIAN -->
+<div class="page" id="page-meridian">
+  <a class="page-back" onclick="showHome()"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10 3L5 8L10 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg> Back</a>
+  <div class="case-hero">
+    <div class="case-meta" style="margin-bottom:20px">
+      <span class="tag">Infrastructure</span>
+      <span class="status-badge status-production">Production</span>
+    </div>
+    <h1>Meridian</h1>
+    <div class="case-meta">
+      <span class="tag">Rust</span><span class="tag">Go</span><span class="tag">Kubernetes</span>
+    </div>
+  </div>
+  <div class="case-body">
+    <div class="case-content">
+      <p>Meridian is a distributed systems platform built for real-time data processing at scale. Designed from first principles, it handles millions of events per second with sub-millisecond latency — without sacrificing reliability or operational simplicity.</p>
+      <h2>The Problem</h2>
+      <p>Existing streaming infrastructure required teams to manage complex clusters, tune countless parameters, and accept unpredictable tail latencies. As data volumes grew, operational overhead grew proportionally.</p>
+      <p>We set out to build a platform that made high-throughput, low-latency data processing accessible — without the operational burden.</p>
+      <h2>Architecture</h2>
+      <p>Meridian is built in Rust for its core processing pipeline, delivering deterministic performance and memory safety without a garbage collector. The control plane is implemented in Go for its excellent concurrency primitives and operational tooling ecosystem.</p>
+      <p>The system is deployed on Kubernetes and uses a custom scheduling layer to co-locate related processing units, reducing inter-node communication and improving cache locality.</p>
+      <h2>Outcomes</h2>
+      <p>In production, Meridian processes over 50 million events per second with p99 latency under 2ms. The system has maintained 99.99% uptime over 18 months of operation.</p>
+    </div>
+    <div class="case-sidebar">
+      <div class="sidebar-block">
+        <h4>Status</h4>
+        <p>Production — actively maintained</p>
+      </div>
+      <div class="sidebar-block">
+        <h4>Stack</h4>
+        <div class="sidebar-tags" style="margin-top:0">
+          <span class="tag">Rust</span><span class="tag">Go</span><span class="tag">Kubernetes</span><span class="tag">gRPC</span><span class="tag">FoundationDB</span>
+        </div>
+      </div>
+      <div class="sidebar-block">
+        <h4>Category</h4>
+        <p>Infrastructure / Data Systems</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CANVAS -->
+<div class="page" id="page-canvas">
+  <a class="page-back" onclick="showHome()"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10 3L5 8L10 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg> Back</a>
+  <div class="case-hero">
+    <div class="case-meta" style="margin-bottom:20px">
+      <span class="tag">Developer Tools</span>
+      <span class="status-badge status-beta">Beta</span>
+    </div>
+    <h1>Canvas</h1>
+    <div class="case-meta">
+      <span class="tag">TypeScript</span><span class="tag">WebGL</span><span class="tag">WASM</span>
+    </div>
+  </div>
+  <div class="case-body">
+    <div class="case-content">
+      <p>Canvas is a visual programming environment for complex system design. It enables engineering teams to model, simulate, and deploy distributed architectures through an intuitive node-based interface — without sacrificing the precision engineers need.</p>
+      <h2>The Problem</h2>
+      <p>Distributed system design lives in whiteboards, documentation, and tribal knowledge. There's no single tool that lets you move from architecture diagram to runnable simulation to deployment configuration.</p>
+      <h2>What We Built</h2>
+      <p>Canvas uses WebGL for its rendering layer, enabling smooth manipulation of diagrams with thousands of nodes. The simulation engine runs in WebAssembly, giving near-native performance for complex system modeling directly in the browser.</p>
+      <p>Teams can define services, data flows, failure modes, and scaling policies visually — then export to Terraform, Kubernetes manifests, or Pulumi configs.</p>
+      <h2>Current State</h2>
+      <p>Canvas is in beta with several design partners. We're currently iterating on the simulation engine and refining the export pipeline based on feedback from production engineering teams.</p>
+    </div>
+    <div class="case-sidebar">
+      <div class="sidebar-block">
+        <h4>Status</h4>
+        <p>Beta — available to design partners</p>
+      </div>
+      <div class="sidebar-block">
+        <h4>Stack</h4>
+        <div class="sidebar-tags" style="margin-top:0">
+          <span class="tag">TypeScript</span><span class="tag">WebGL</span><span class="tag">WASM</span><span class="tag">React</span>
+        </div>
+      </div>
+      <div class="sidebar-block">
+        <h4>Category</h4>
+        <p>Developer Tools / Visual Programming</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FORGE -->
+<div class="page" id="page-forge">
+  <a class="page-back" onclick="showHome()"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10 3L5 8L10 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg> Back</a>
+  <div class="case-hero">
+    <div class="case-meta" style="margin-bottom:20px">
+      <span class="tag">Hardware Interface</span>
+      <span class="status-badge status-development">Development</span>
+    </div>
+    <h1>Forge</h1>
+    <div class="case-meta">
+      <span class="tag">C++</span><span class="tag">Embedded</span><span class="tag">IoT</span>
+    </div>
+  </div>
+  <div class="case-body">
+    <div class="case-content">
+      <p>Forge is a unified firmware development kit that bridges embedded systems and cloud infrastructure. It abstracts the complexity of hardware communication, giving firmware engineers a clean API from microcontrollers all the way to edge computing nodes.</p>
+      <h2>The Problem</h2>
+      <p>The gap between embedded development and cloud infrastructure is wide and expensive. Teams write custom glue code for every hardware platform, re-implementing the same patterns with subtle differences that cause hard-to-debug issues at scale.</p>
+      <h2>The Approach</h2>
+      <p>Forge provides a hardware abstraction layer written in C++ that handles communication protocols, OTA update delivery, telemetry collection, and device management. Above the HAL, a lightweight runtime manages local state and cloud synchronization.</p>
+      <p>The kit supports ARM Cortex-M, RISC-V, and ESP32 platforms out of the box, with a clean extension interface for custom hardware.</p>
+      <h2>Current Status</h2>
+      <p>Forge is in active development. The core HAL and runtime are feature-complete. We're currently working on the cloud management console and hardening the OTA update system.</p>
+    </div>
+    <div class="case-sidebar">
+      <div class="sidebar-block">
+        <h4>Status</h4>
+        <p>In development — not yet public</p>
+      </div>
+      <div class="sidebar-block">
+        <h4>Stack</h4>
+        <div class="sidebar-tags" style="margin-top:0">
+          <span class="tag">C++</span><span class="tag">Embedded</span><span class="tag">IoT</span><span class="tag">MQTT</span>
+        </div>
+      </div>
+      <div class="sidebar-block">
+        <h4>Category</h4>
+        <p>Hardware Interface / IoT</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ARTICLE 1 -->
+<div class="page" id="page-article1">
+  <a class="page-back" onclick="showHome('#research')"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10 3L5 8L10 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg> Back</a>
+  <div class="article-hero">
+    <div class="research-meta" style="margin-bottom:16px">
+      <span>March 2026</span><span>·</span><span>12 min read</span><span>·</span><span>Distributed Systems</span>
+    </div>
+    <h1>On Building Resilient Distributed Systems</h1>
+  </div>
+  <div class="article-content">
+    <p>Distributed systems fail. That's not a flaw — it's a fundamental property of any system composed of independent components communicating over a network. The question isn't whether your system will experience partial failure, but whether it degrades gracefully when it does.</p>
+    <blockquote>"The network is reliable" is the first of the eight fallacies of distributed computing. Every architecture decision you make should be stress-tested against its negation.</blockquote>
+    <h2>Designing for Failure Modes</h2>
+    <p>Resilience starts before a single line of code is written. The most important exercise in distributed system design is enumerating failure modes — not to prevent them, but to understand how your system behaves when they occur.</p>
+    <p>For every component in your architecture, ask: what happens when this is unavailable? What happens when it's slow? What happens when it returns incorrect results? The answers shape your circuit breakers, your retry logic, your fallback paths.</p>
+    <h2>The Role of Idempotency</h2>
+    <p>Retries are essential in distributed systems. Networks fail, services restart, timeouts happen. But retrying non-idempotent operations creates data consistency problems that are significantly harder to fix than the original failure.</p>
+    <p>Design operations to be safe to repeat. Use idempotency keys for mutations. Build consumers that handle duplicate messages gracefully. This isn't defensive programming — it's foundational to building systems that can self-heal.</p>
+    <h2>Observability as Infrastructure</h2>
+    <p>You cannot reason about system behavior you cannot observe. Distributed tracing, structured logging, and fine-grained metrics aren't optional in complex systems — they're as important as the system itself.</p>
+    <p>At Nest, we treat observability as a first-class concern from the first deployment. It's significantly harder to retrofit than to build in from the start.</p>
+  </div>
+</div>
+
+<!-- ARTICLE 2 -->
+<div class="page" id="page-article2">
+  <a class="page-back" onclick="showHome('#research')"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10 3L5 8L10 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg> Back</a>
+  <div class="article-hero">
+    <div class="research-meta" style="margin-bottom:16px">
+      <span>February 2026</span><span>·</span><span>8 min read</span><span>·</span><span>Systems Architecture</span>
+    </div>
+    <h1>The Case for Vertical Integration</h1>
+  </div>
+  <div class="article-content">
+    <p>The conventional wisdom in technology product development favors horizontal specialization: use the best-in-class tool for each layer, integrate at well-defined interfaces, and swap components as better options emerge.</p>
+    <p>We've come to believe this is often the wrong model — particularly for companies building at the intersection of hardware and software, or anyone where performance and user experience are existential concerns.</p>
+    <h2>What Vertical Integration Actually Means</h2>
+    <p>Vertical integration doesn't mean building everything from scratch. It means owning the interfaces between layers, so you can optimize across them. Apple doesn't just make the chip and the OS — they design the chip <em>for</em> the OS. That cross-layer optimization is where the real performance gains live.</p>
+    <h2>The Interface Tax</h2>
+    <p>Every abstraction layer has a cost. This is well understood in performance-critical systems. What's less discussed is the product design cost: when you don't own an interface, you can't change its behavior. You're constrained to what the interface exposes.</p>
+    <p>This matters enormously in product development. The most interesting features often require cooperation across layers that were designed independently. Vertical integration makes this possible.</p>
+    <h2>When to Apply It</h2>
+    <p>Vertical integration has real costs — higher engineering investment, more surface area to maintain. It's the right choice when the experience you're building genuinely requires cross-layer optimization, and when you have the engineering capacity to maintain what you build.</p>
+  </div>
+</div>
+
+<!-- ARTICLE 3 -->
+<div class="page" id="page-article3">
+  <a class="page-back" onclick="showHome('#research')"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10 3L5 8L10 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg> Back</a>
+  <div class="article-hero">
+    <div class="research-meta" style="margin-bottom:16px">
+      <span>January 2026</span><span>·</span><span>10 min read</span><span>·</span><span>Developer Tools</span>
+    </div>
+    <h1>Rethinking Developer Experience</h1>
+  </div>
+  <div class="article-content">
+    <p>Developer experience has become a product category. But most tools that claim to improve DX are solving the wrong problem — they're reducing keystrokes when they should be reducing cognitive load.</p>
+    <p>These are not the same thing. A tool that auto-completes boilerplate still requires you to hold the boilerplate's structure in your head. A tool that eliminates the need to think about the boilerplate at all is genuinely different.</p>
+    <h2>Cognitive Load as the Real Metric</h2>
+    <p>The limiting factor in software development isn't typing speed or even syntax memorization. It's the number of things a developer needs to hold in working memory simultaneously to make forward progress.</p>
+    <p>This reframing changes how you design developer tools. Instead of asking "how do we make this faster?" ask "how do we make this require less mental state?"</p>
+    <h2>Progressive Disclosure in Tooling</h2>
+    <p>The best developer tools apply the principle of progressive disclosure: show only what's necessary for the current task, but make everything else accessible when needed. The zero-config default gets you started; the escape hatches let you go deep.</p>
+    <p>This is hard to build. It requires a sophisticated model of the user's mental state at each step, and deep investment in the defaults. But it's the difference between tools people tolerate and tools people love.</p>
+    <h2>What We've Learned Building Canvas</h2>
+    <p>In building Canvas, we've run into every version of this problem. The primitives that feel natural to systems engineers look alien to software developers. The abstractions that simplify common cases obscure uncommon ones. There's no clean answer — only continuous iteration driven by watching real users work.</p>
+  </div>
+</div>
+
+<!-- ALL ARTICLES -->
+<div class="page" id="page-allArticles">
+  <a class="page-back" onclick="showHome('#research')"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10 3L5 8L10 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg> Back</a>
+  <p class="section-tag" style="margin-bottom:16px">Research & Learning</p>
+  <h1 style="font-size:clamp(32px,4vw,56px);font-weight:300;letter-spacing:-.025em;color:var(--white);margin-bottom:64px">All Articles</h1>
+  <div class="research-list">
+    <a class="research-item" onclick="showPage('article1')">
+      <div>
+        <div class="research-meta"><span>March 2026</span><span>·</span><span>12 min read</span><span>·</span><span>Distributed Systems</span></div>
+        <h3>On Building Resilient Distributed Systems</h3>
+        <p>Exploring patterns for fault tolerance and graceful degradation in modern distributed architectures.</p>
+      </div>
+      <span class="research-arrow">↗</span>
+    </a>
+    <a class="research-item" onclick="showPage('article2')">
+      <div>
+        <div class="research-meta"><span>February 2026</span><span>·</span><span>8 min read</span><span>·</span><span>Systems Architecture</span></div>
+        <h3>The Case for Vertical Integration</h3>
+        <p>Why controlling the full stack — from hardware to user interface — creates better products.</p>
+      </div>
+      <span class="research-arrow">↗</span>
+    </a>
+    <a class="research-item" onclick="showPage('article3')">
+      <div>
+        <div class="research-meta"><span>January 2026</span><span>·</span><span>10 min read</span><span>·</span><span>Developer Tools</span></div>
+        <h3>Rethinking Developer Experience</h3>
+        <p>How we approach tooling design to reduce cognitive load and increase engineering velocity.</p>
+      </div>
+      <span class="research-arrow">↗</span>
+    </a>
+  </div>
+</div>
+
+<!-- PRIVACY -->
+<div class="page" id="page-privacy">
+  <a class="page-back" onclick="showHome()"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10 3L5 8L10 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg> Back</a>
+  <p class="section-tag" style="margin-bottom:16px">Legal</p>
+  <h1 style="font-size:clamp(32px,4vw,56px);font-weight:300;letter-spacing:-.025em;color:var(--white);margin-bottom:48px">Privacy Policy</h1>
+  <div class="legal-content">
+    <p>Last updated: June 2026</p>
+    <h2>Information We Collect</h2>
+    <p>WEB fetch collects information you provide directly to us, such as when you contact us via email or through our contact form. This may include your name, email address, and any information you choose to include in your message.</p>
+    <p>We also collect information automatically when you visit our website, including your IP address, browser type, referring URLs, and pages visited. This information is used solely for analytics and improving our website.</p>
+    <h2>How We Use Your Information</h2>
+    <ul>
+      <li>To respond to your inquiries and communications</li>
+      <li>To improve our website and services</li>
+      <li>To understand how visitors interact with our site</li>
+    </ul>
+    <h2>Information Sharing</h2>
+    <p>We do not sell, trade, or otherwise transfer your personal information to outside parties. We do not share your information with third parties except as necessary to operate our website or as required by law.</p>
+    <h2>Data Retention</h2>
+    <p>We retain personal information for as long as necessary to fulfill the purposes for which it was collected, or as required by applicable law.</p>
+    <h2>Contact</h2>
+    <p>If you have questions about this privacy policy, please contact us at info@webfetch.io.</p>
+  </div>
+</div>
+
+<!-- TERMS -->
+<div class="page" id="page-terms">
+  <a class="page-back" onclick="showHome()"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10 3L5 8L10 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg> Back</a>
+  <p class="section-tag" style="margin-bottom:16px">Legal</p>
+  <h1 style="font-size:clamp(32px,4vw,56px);font-weight:300;letter-spacing:-.025em;color:var(--white);margin-bottom:48px">Terms of Service</h1>
+  <div class="legal-content">
+    <p>Last updated: June 2026</p>
+    <h2>Acceptance of Terms</h2>
+    <p>By accessing and using the WEB fetch website, you accept and agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our website.</p>
+    <h2>Use of Website</h2>
+    <p>You may use this website for lawful purposes only. You agree not to use this site in any way that could damage, disable, or impair the website, or interfere with any other party's use of the website.</p>
+    <h2>Intellectual Property</h2>
+    <p>All content on this website, including text, graphics, logos, and code, is the property of WEB fetch and is protected by applicable intellectual property laws. You may not reproduce, distribute, or create derivative works without our express written permission.</p>
+    <h2>Disclaimer</h2>
+    <p>This website is provided on an "as is" basis. WEB fetch makes no warranties, expressed or implied, regarding the accuracy, completeness, or reliability of any content on this site.</p>
+    <h2>Limitation of Liability</h2>
+    <p>WEB fetch shall not be liable for any indirect, incidental, special, or consequential damages arising from your use of this website.</p>
+    <h2>Contact</h2>
+    <p>For questions about these terms, contact us at info@webfetch.io.</p>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script src="nest-technologies.js"></script>
+</body>
+</html>
+HTMLEOF
